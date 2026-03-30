@@ -705,6 +705,13 @@ def main():
     # Show credential configuration UI
     show_credential_config()
 
+    # Reload environment variables (in case they were just saved)
+    from dotenv import load_dotenv
+    load_dotenv(override=True)
+
+    # Get AWS profile from environment (needed for API calls)
+    aws_profile = os.getenv('AWS_PROFILE', None)
+
     # Load mode selection
     st.sidebar.markdown("---")
     st.sidebar.subheader("🌍 Region Selection")
