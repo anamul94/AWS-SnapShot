@@ -1,0 +1,70 @@
+╔══════════════════════════════════════════════════════════════╗
+║          AWS SNAPSHOT MANAGER - QUICK START                  ║
+╚══════════════════════════════════════════════════════════════╝
+
+For people who just want to get started fast!
+
+════════════════════════════════════════════════════════════════
+
+🪟 WINDOWS USERS:
+
+  1. Double-click:  setup.bat
+     (Wait for it to finish - installs Python packages)
+
+  2. Double-click:  run.bat
+     (Opens the app in your browser)
+
+  3. In the browser:
+     - Look at the LEFT sidebar
+     - Click "🔑 Configure AWS Credentials"
+     - Enter your AWS keys
+     - Click "💾 Save"
+     - Click "🧪 Test"
+     - Refresh page (F5)
+
+  4. Click "🔄 Load Snapshots"
+
+  Done! 🎉
+
+════════════════════════════════════════════════════════════════
+
+🐧 LINUX/MAC USERS:
+
+  1. Open Terminal, type:  make setup
+     (Wait for it to finish - installs Python packages)
+
+  2. Type:  make run
+     (Opens the app in your browser)
+
+  3. In the browser:
+     - Look at the LEFT sidebar
+     - Click "🔑 Configure AWS Credentials"
+     - Enter your AWS keys
+     - Click "💾 Save"
+     - Click "🧪 Test"
+     - Refresh page (F5)
+
+  4. Click "🔄 Load Snapshots"
+
+  Done! 🎉
+
+════════════════════════════════════════════════════════════════
+
+🔑 Don't have AWS keys?
+
+  Get them here:
+  https://console.aws.amazon.com/iam/
+
+  1. Click: Users → Your name → Security credentials
+  2. Click: Create access key
+  3. Copy both values (Access Key + Secret Key)
+  4. Paste into the app
+
+════════════════════════════════════════════════════════════════
+
+❓ Need more help?
+
+  - See SETUP.md for detailed instructions
+  - See USER-GUIDE.md for step-by-step guide with pictures
+
+════════════════════════════════════════════════════════════════
